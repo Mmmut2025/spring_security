@@ -1,0 +1,16 @@
+
+<window  xmlns:n="native">
+		<n:form name='loginForm' action="j_spring_security_check" method='POST'>
+
+				<n:input type='text' name='j_username' value=''/>
+				<n:input type='password' name='j_password' />
+	<n:input name="submit" type="submit"
+					value="submit" />
+
+		  <n:input type="hidden" name="${_csrf.parameterName}"
+			value="${_csrf.token}" />
+
+		</n:form>
+		
+
+   </window>

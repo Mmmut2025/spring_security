@@ -1,0 +1,14 @@
+<?page title="new page title" contentType="text/html;charset=UTF-8"?>
+
+<?init class="authentication.UserAuthentication"?>
+<!-- i want before loadind the main page user is login or not ,if login then show the main page otherwise redirect to home/index page-->
+
+<zk>
+<window title="Main page" border="normal" apply="authentication.LogoutComposer">
+	<label>Welcome ${session.getAttribute("USER")}</label>
+	<space></space><space></space>
+	<button label="logout" id="logoutBtn"></button>
+</window>
+</zk>
+
+<!-- init() method call before loading/rendering the main page content-->
